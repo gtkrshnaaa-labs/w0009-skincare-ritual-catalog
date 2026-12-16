@@ -17,58 +17,104 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="home">
+  <body data-page="home" data-nav="home">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
     <main id="main-content" class="page-main" tabindex="-1">
-      <section class="page-hero">
-        <p class="eyebrow">Clean skincare</p>
-        <h1>A short shelf for consistent skin rituals.</h1>
-        <p class="lede">A design stock skincare catalog scaffold with ingredient-first product pages, skin type filters, and a routine builder.</p>
-      </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Clean skincare</p>
+            <h1 id="hero-title">A short shelf for consistent skin rituals.</h1>
+            <p class="lede">Fragrance-free formulas with plain ingredient lists, clear usage steps, and a small routine builder for morning and evening.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="pages/products.html">Browse the shelf</a>
+              <a class="btn btn--ghost" href="pages/routines.html">Build a routine</a>
+            </div>
+          </div>
+          <div class="hero__media" style="--tint: #f0f2ef">
+            <img src="assets/images/items/barrier-cream.png" alt="Barrier Cream" width="720" height="720" decoding="async" />
+            <span class="badge">Barrier support</span>
           </div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Product catalog template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Product detail template</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Routine and journal routes</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+      </section>
+
+      <section class="section" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Featured</p>
+            <h2 id="featured-title">Start with three products.</h2>
+          </div>
+          <a class="text-link" href="pages/products.html">View all products</a>
+        </div>
+        <div id="featured-grid" class="item-grid item-grid--three"></div>
+      </section>
+
+      <section class="story-band" aria-labelledby="story-title">
+        <div class="story-band__inner">
+          <div>
+            <p class="eyebrow">About the product list</p>
+            <h2 id="story-title">Simple formulas, honest claims.</h2>
+            <p>We make a short shelf of barrier-friendly products with ingredients you can pronounce and steps that are easy to keep up with.</p>
+            <a class="text-link" href="pages/journal.html">Read skin notes</a>
+          </div>
+          <dl class="fact-row"><div><dt>Formulas</dt><dd>Fragrance-free</dd></div><div><dt>Shelf</dt><dd>Eight essentials</dd></div><div><dt>Routines</dt><dd>Morning + evening</dd></div></dl>
         </div>
       </section>
 
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+      <section class="section" aria-labelledby="home-journal-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Skin notes</p>
+            <h2 id="home-journal-title">Plain-language notes on ingredients and habits.</h2>
+          </div>
+          <a class="text-link" href="pages/journal.html">Read all notes</a>
+        </div>
+        <div id="journal-preview" class="journal-preview"></div>
+      </section>
+
+      <section class="visit-band" aria-labelledby="visit-title">
+        <div class="visit-band__inner">
+          <div>
+            <p class="eyebrow">Visit</p>
+            <h2 id="visit-title">Start with three steps, not ten.</h2>
+            <p>Cleanse, moisturise, protect. Build a routine you will actually repeat, then add one active when your skin is ready.</p>
+          </div>
+          <div class="visit-band__meta">
+            <div><span>Routine</span><strong>3 core steps</strong></div><div><span>Support</span><strong>Plain-language notes</strong></div>
+            <a class="btn btn--primary btn--sm" href="pages/about.html">Read our approach</a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

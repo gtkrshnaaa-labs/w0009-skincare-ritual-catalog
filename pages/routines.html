@@ -17,9 +17,13 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="src/styles/tokens.css" />
     <link rel="stylesheet" href="src/styles/base.css" />
-    <link rel="stylesheet" href="src/styles/components.css" />
+    <link rel="stylesheet" href="src/styles/layout.css" />
+    <link rel="stylesheet" href="src/styles/catalog.css" />
+    <link rel="stylesheet" href="src/styles/detail.css" />
+    <link rel="stylesheet" href="src/styles/overlay.css" />
+    <link rel="stylesheet" href="src/styles/info.css" />
   </head>
-  <body data-page="routines">
+  <body data-page="routines" data-nav="routines">
     <a href="#main-content" class="skip-link">Skip to content</a>
     <header id="site-header" class="site-header"></header>
 
@@ -27,48 +31,50 @@
       <section class="page-hero">
         <p class="eyebrow">Build a routine</p>
         <h1>Morning and evening steps without clutter.</h1>
-        <p class="lede">Routine builder template for step order, optional add-ons, and saved routine summary.</p>
+        <p class="lede">Tick the steps you want to keep in your routine. Your selections stay in this browser so you can return to them later.</p>
       </section>
-
-      <section class="section" aria-labelledby="modules-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">Template scaffold</p>
-            <h2 id="modules-title">Modules waiting for implementation.</h2>
+      <section class="section info-section" aria-label="Routines">
+        <div class="checklist" data-checklist="routine" data-status-label="steps selected">
+          <div class="checklist__head">
+            <h2>My routine checklist</h2>
+            <p class="checklist__status" data-check-status></p>
+          </div>
+          <div class="checklist__groups"><div class="checklist__group"><h3>Morning</h3><div class="checklist__items"><label class="checklist__item"><input type="checkbox" data-check-id="g0-i0" /><span>Gentle Gel Cleanser or Soft Micellar Water</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i1" /><span>Calm Serum</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i2" /><span>Barrier Cream or Night Repair Oil</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g0-i3" /><span>Daily Fluid SPF 45</span></label></div></div><div class="checklist__group"><h3>Evening</h3><div class="checklist__items"><label class="checklist__item"><input type="checkbox" data-check-id="g1-i0" /><span>Soft Micellar Water</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i1" /><span>Gentle Gel Cleanser</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i2" /><span>Calm Serum</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i3" /><span>Barrier Cream</span></label><label class="checklist__item"><input type="checkbox" data-check-id="g1-i4" /><span>Weekly Clay Wash (once a week)</span></label></div></div></div>
+          <div class="checklist__actions">
+            <button type="button" class="btn btn--soft btn--sm" data-check-reset>Reset routine</button>
           </div>
         </div>
-        <div class="scaffold-grid">
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">01</span>
-            <h3>Step cards</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">02</span>
-            <h3>Routine builder</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
-          <article class="scaffold-card">
-            <span class="scaffold-card__index">03</span>
-            <h3>Saved routine panel</h3>
-            <p>Placeholder module ready for implementation from docs/prd.md.</p>
-          </article>
+        <div class="info-block">
+          <h2>Keep it short</h2>
+          <p>Start with cleanse, moisturise, and protect. Add a serum or a weekly wash only when the basics feel settled and comfortable.</p>
         </div>
-      </section>
-
-      <section class="section" aria-label="Scaffold note">
-        <div class="callout">
-          <p><strong>Scaffold template only.</strong> Product requirements live in <code>docs/prd.md</code>. Content, data, interactions, and tests are planned for later tasks.</p>
-          <a class="btn" href="index.html">Back to home</a>
+        <div class="info-block">
+          <h2>One change at a time</h2>
+          <p>When adding something new, introduce one product and use it for at least two weeks before judging. Skin often needs time to adjust.</p>
         </div>
       </section>
     </main>
 
     <footer id="site-footer" class="site-footer"></footer>
+    <div id="item-modal" class="modal-backdrop" aria-hidden="true"></div>
+    <div id="tray-drawer" class="drawer-backdrop" aria-hidden="true"></div>
+    <div id="live-toast" class="live-toast" role="status" aria-live="polite" aria-atomic="true"></div>
 
     <script src="src/data/site.data.js" defer></script>
+    <script src="src/data/items.data.js" defer></script>
+    <script src="src/data/blog.data.js" defer></script>
+    <script src="src/state/store.js" defer></script>
+    <script src="src/lib/focus-trap.js" defer></script>
+    <script src="src/components/cards.js" defer></script>
     <script src="src/components/header.js" defer></script>
     <script src="src/components/footer.js" defer></script>
+    <script src="src/components/modal.js" defer></script>
+    <script src="src/components/drawer.js" defer></script>
+    <script src="src/pages/home.js" defer></script>
+    <script src="src/pages/catalog.js" defer></script>
+    <script src="src/pages/detail.js" defer></script>
+    <script src="src/pages/journal.js" defer></script>
+    <script src="src/pages/info.js" defer></script>
     <script src="src/main.js" defer></script>
   </body>
 </html>

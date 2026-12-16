@@ -3,7 +3,7 @@
 - Repository: `w0009-skincare-ritual-catalog`
 - Concept: Clean skincare catalog
 - Owner: gtkrshnaaa
-- Status: Scaffold template
+- Status: Implemented (v1)
 - Design direction: Pure crisp monochrome light
 
 ## 1. Product Summary
@@ -69,3 +69,6 @@ Pure crisp monochrome light theme: white and soft gray surfaces, obsidian type a
 
 ## 13. Scaffold Status
 The repository contains this PRD, themed shell, placeholder routes, Docker config, and lifecycle scripts. Product data, routine logic, content, and tests come later.
+
+## 14. Implementation Status
+All PRD routes, data models, interactions, Three.js item renders, automated Playwright checks, and verification evidence are implemented in v1.
