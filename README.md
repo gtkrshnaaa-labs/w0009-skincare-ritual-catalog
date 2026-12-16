@@ -108,4 +108,5 @@ w0009-skincare-ritual-catalog/
 
 ## Design Direction
 
-Pure crisp monochrome light: canvas `#fafafa`, accent `#111111`, primary button `#111111`. Display headings use `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif` and interface copy uses `'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif`.
+Clinical apothecary with soft capsule shapes: floating pill header, giant gradient orbs, circle product halos, wide split catalog cards, rounded pill filters, and soft rounded drawer. Bespoke stylesheet: `src/styles/site.css`.
+
