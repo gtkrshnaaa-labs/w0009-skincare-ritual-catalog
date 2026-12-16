@@ -1,15 +1,15 @@
 {
   "schema": "verification-index/v1",
   "project": "Dewpoint Skin Rituals",
-  "updated_at": "2026-12-16T10:13:02.357196Z",
+  "updated_at": "2026-12-16T11:46:28.259391Z",
   "packages": [
     {
       "id": "task-002-skincare-ritual-catalog",
       "path": "tasks/task-002-skincare-ritual-catalog",
       "status": "verified",
-      "revision": 1,
+      "revision": 2,
       "score": 100,
-      "seal": "2488984ed123b24c5f627c73f6507c989045d86b1cf003fd0e87308f80bad90b"
+      "seal": "6987976e4afaeaae33b6fdbdf790f0df9819a9ac41b4227d51b1b0d0c73d93dc"
     }
   ]
 }

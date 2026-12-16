@@ -26,16 +26,16 @@
     "title": "Dewpoint Skin Rituals complete site from PRD",
     "summary": "Design stock clean skincare catalog scaffold with product detail, routine builder, favorites, and cart drawer.",
     "status": "verified",
-    "revision": 1,
-    "created_at": "2026-12-16T10:12:59.202396Z",
-    "sealed_at": "2026-12-16T10:12:59.202396Z"
+    "revision": 2,
+    "created_at": "2026-12-16T11:46:27.350358Z",
+    "sealed_at": "2026-12-16T11:46:27.350358Z"
   },
   "project": {
     "name": "Dewpoint Skin Rituals",
     "path": "w0009-skincare-ritual-catalog",
     "branch": "devv",
-    "commit": "4affd96ff5967cf80376431ee98985a42001b31e",
-    "task_file": "tasks/002-implement-site-from-prd.md"
+    "commit": "9a7b33e7305af184c6044a9e102f1f6cf293b1e8",
+    "task_file": "tasks/003-unique-original-redesign.md"
   },
   "environment": {
     "delivery": "Static site plus Docker nginx bundle",
@@ -76,7 +76,7 @@
     {
       "id": "home-desktop",
       "file": "01-home-desktop.jpg",
-      "relativePath": "screenshots/run-001/01-home-desktop.jpg",
+      "relativePath": "screenshots/run-002/01-home-desktop.jpg",
       "state": "desktop",
       "page": "/",
       "feature": "home",
@@ -90,13 +90,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "ea71a23a2e3963286d3693dab3ef349bc278c1dfd19be71f36ebb2ac4876290b",
-      "bytes": 282583
+      "sha256": "b1f8fd7cab90b91db109ca9f241005b27f52b1485bf4662e2816f780fed4cd08",
+      "bytes": 289446
     },
     {
       "id": "home-mobile",
       "file": "02-home-mobile.jpg",
-      "relativePath": "screenshots/run-001/02-home-mobile.jpg",
+      "relativePath": "screenshots/run-002/02-home-mobile.jpg",
       "state": "mobile",
       "page": "/",
       "feature": "home",
@@ -110,13 +110,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "8cd1689dc58aec8ebf1d14d0b7eaf9216eb212e69cfffc666721214d3ea3ae3b",
-      "bytes": 205175
+      "sha256": "f76b511f2d3a4a56c63fd33cf1821b8923a96bc25b21251b69f3f9a6ce460d88",
+      "bytes": 215478
     },
     {
       "id": "catalog-desktop",
       "file": "03-catalog-desktop.jpg",
-      "relativePath": "screenshots/run-001/03-catalog-desktop.jpg",
+      "relativePath": "screenshots/run-002/03-catalog-desktop.jpg",
       "state": "desktop",
       "page": "/pages/products.html",
       "feature": "catalog",
@@ -130,13 +130,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "a82584d45180c715372df2165d5202b163ea1de2a1839edaaa014d27e31d56bc",
-      "bytes": 190681
+      "sha256": "d5eb3491e12c02ae42fb9387c9cd31e8b2bfc080fb3abccf102dac5a259068c8",
+      "bytes": 195781
     },
     {
       "id": "catalog-mobile",
       "file": "04-catalog-mobile.jpg",
-      "relativePath": "screenshots/run-001/04-catalog-mobile.jpg",
+      "relativePath": "screenshots/run-002/04-catalog-mobile.jpg",
       "state": "mobile",
       "page": "/pages/products.html",
       "feature": "catalog",
@@ -150,13 +150,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "e03a8b31fd94fa2b654f354ca21923ac142c098064b0098bc05962426a568174",
-      "bytes": 159455
+      "sha256": "d07a026db1b649961c3e5cbead59f2918cc8060fba631a501d923e4bbd2623cc",
+      "bytes": 147913
     },
     {
       "id": "catalog-search-results",
       "file": "05-catalog-search-results.jpg",
-      "relativePath": "screenshots/run-001/05-catalog-search-results.jpg",
+      "relativePath": "screenshots/run-002/05-catalog-search-results.jpg",
       "state": "search results",
       "page": "/pages/products.html",
       "feature": "search",
@@ -170,13 +170,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3bd0f2a8cd7b7e8dd784c1ae0cbaebbfe58b30957697c87eba15e1dacd0ae821",
-      "bytes": 86543
+      "sha256": "e439be5d9d26187c258b543e9107bfc99e6cd331b86d564b66a5093b67517d87",
+      "bytes": 86823
     },
     {
       "id": "catalog-filter",
       "file": "06-catalog-filter.jpg",
-      "relativePath": "screenshots/run-001/06-catalog-filter.jpg",
+      "relativePath": "screenshots/run-002/06-catalog-filter.jpg",
       "state": "filter applied",
       "page": "/pages/products.html",
       "feature": "filter",
@@ -190,13 +190,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "9463ed6c474c12b34d52254f4d6461f071f7f28e346f048caead9dfca1fbaefd",
-      "bytes": 113868
+      "sha256": "ca83e3556b37a45fffa4c76bc69ffb1cf3118271a6f30b3ab0561e0c4e42da8d",
+      "bytes": 118086
     },
     {
       "id": "catalog-empty-state",
       "file": "07-catalog-empty-state.jpg",
-      "relativePath": "screenshots/run-001/07-catalog-empty-state.jpg",
+      "relativePath": "screenshots/run-002/07-catalog-empty-state.jpg",
       "state": "empty state",
       "page": "/pages/products.html",
       "feature": "search",
@@ -210,13 +210,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "f0b08bd8d174e5e66da581825216fc78fb0b88c87663aadfdac5d87f35adc28a",
-      "bytes": 85739
+      "sha256": "1d21f1e4c9c0db820c4c30d0474d796ede5d23405d6668c1e0309a921c220b6d",
+      "bytes": 87200
     },
     {
       "id": "catalog-quick-look-modal",
       "file": "08-catalog-quick-look-modal.jpg",
-      "relativePath": "screenshots/run-001/08-catalog-quick-look-modal.jpg",
+      "relativePath": "screenshots/run-002/08-catalog-quick-look-modal.jpg",
       "state": "modal open",
       "page": "/pages/products.html",
       "feature": "quick look dialog",
@@ -230,13 +230,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "23aa94793d78dcec88be6c3b923edae4b60a310ce055beb5199f8c4311eec8af",
-      "bytes": 56483
+      "sha256": "5f36e3064c96e2d7705b6381d9b2cca4e4f07c1436f77f3bb2c00de4deb6bcef",
+      "bytes": 51015
     },
     {
       "id": "tray-empty-desktop",
       "file": "09-tray-empty-desktop.jpg",
-      "relativePath": "screenshots/run-001/09-tray-empty-desktop.jpg",
+      "relativePath": "screenshots/run-002/09-tray-empty-desktop.jpg",
       "state": "empty drawer",
       "page": "/pages/products.html",
       "feature": "tray drawer",
@@ -250,13 +250,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "835572e731c0ce2415642ed6963f56a8dff08da81d608e10622fc0f6384cf56a",
-      "bytes": 46445
+      "sha256": "f3e889eda6028e31011b11b6c809d5a8da53630668ef316e25cdbf92d38c011e",
+      "bytes": 44122
     },
     {
       "id": "tray-filled-desktop",
       "file": "10-tray-filled-desktop.jpg",
-      "relativePath": "screenshots/run-001/10-tray-filled-desktop.jpg",
+      "relativePath": "screenshots/run-002/10-tray-filled-desktop.jpg",
       "state": "filled drawer",
       "page": "/pages/products.html",
       "feature": "tray drawer",
@@ -270,13 +270,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "d6dc0680b918fab81e85ffdf5cf7afc15d90221980de842d6ec3bfac1c660eba",
-      "bytes": 46749
+      "sha256": "cb5b149fba9c82071ce131c65fbab80e7b9605848dc587d55682b4d77b83ef50",
+      "bytes": 43627
     },
     {
       "id": "catalog-favorites",
       "file": "11-catalog-favorites.jpg",
-      "relativePath": "screenshots/run-001/11-catalog-favorites.jpg",
+      "relativePath": "screenshots/run-002/11-catalog-favorites.jpg",
       "state": "favorite saved",
       "page": "/pages/products.html",
       "feature": "favorites",
@@ -290,13 +290,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "dcd6413fcfd1578f0c974a248457a97e1125656453df1b0aa76fac10d0cd055e",
-      "bytes": 191822
+      "sha256": "cf2bf7de86639039bf20bb83ef6c7477db418f879f9178d6faa2a475436bb412",
+      "bytes": 198704
     },
     {
       "id": "detail-desktop",
       "file": "12-detail-desktop.jpg",
-      "relativePath": "screenshots/run-001/12-detail-desktop.jpg",
+      "relativePath": "screenshots/run-002/12-detail-desktop.jpg",
       "state": "desktop",
       "page": "/pages/products/gentle-gel-cleanser.html",
       "feature": "item detail",
@@ -310,13 +310,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "6ea55a57e766616b3763cf2cb303984df34ab13e1ed5d7159dfb6de0d8d1eb10",
-      "bytes": 179958
+      "sha256": "a59504e74c92ad0a24d0a1fe2779fa20a576b95922fd20059d02409d3d38a7d8",
+      "bytes": 184069
     },
     {
       "id": "detail-mobile",
       "file": "13-detail-mobile.jpg",
-      "relativePath": "screenshots/run-001/13-detail-mobile.jpg",
+      "relativePath": "screenshots/run-002/13-detail-mobile.jpg",
       "state": "mobile",
       "page": "/pages/products/gentle-gel-cleanser.html",
       "feature": "item detail",
@@ -330,13 +330,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "3265272e9a934d6578ea90a6d3dbbbfdabb908419e8639405eab72ee18f2ba56",
-      "bytes": 140889
+      "sha256": "a64fc2ab64129fa9bfff894747ae109af857e4f36372cfff72d9b9738b94f8f8",
+      "bytes": 148141
     },
     {
       "id": "journal-index",
       "file": "14-journal-index.jpg",
-      "relativePath": "screenshots/run-001/14-journal-index.jpg",
+      "relativePath": "screenshots/run-002/14-journal-index.jpg",
       "state": "desktop",
       "page": "/pages/journal.html",
       "feature": "journal index",
@@ -350,13 +350,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "158664466bd0fbb120f1cd28ff886d9dff61a579c1168f0569d84578f69a171d",
-      "bytes": 177078
+      "sha256": "ae55945c5f8cf22e0f3b5e85ec62a604e7053314ca195e298080091d1168c1ac",
+      "bytes": 162294
     },
     {
       "id": "journal-post",
       "file": "15-journal-post.jpg",
-      "relativePath": "screenshots/run-001/15-journal-post.jpg",
+      "relativePath": "screenshots/run-002/15-journal-post.jpg",
       "state": "desktop",
       "page": "/pages/journal/order-of-a-simple-routine.html",
       "feature": "journal article",
@@ -370,13 +370,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "481490f73640e01b6769d69a15cde558fdb8f8c54c0e5c0e03d9eb14fd9f485a",
-      "bytes": 115372
+      "sha256": "d59a2bb9668e9b5b896c301c00368fed078bd88fe4b0d086399ce332764ba501",
+      "bytes": 106472
     },
     {
       "id": "routines-desktop",
       "file": "16-routines-desktop.jpg",
-      "relativePath": "screenshots/run-001/16-routines-desktop.jpg",
+      "relativePath": "screenshots/run-002/16-routines-desktop.jpg",
       "state": "desktop",
       "page": "/pages/routines.html",
       "feature": "routines",
@@ -390,13 +390,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7d69aa04d603c0ebed4c1ea0b1ca7282659272624fb788d65ca56eef423bafaa",
-      "bytes": 122260
+      "sha256": "622591f7f27b73140f94a9f78eea47effa69322b1e4bbda32f431f5db5758e80",
+      "bytes": 127690
     },
     {
       "id": "routines-checked",
       "file": "17-routines-checked.jpg",
-      "relativePath": "screenshots/run-001/17-routines-checked.jpg",
+      "relativePath": "screenshots/run-002/17-routines-checked.jpg",
       "state": "checklist checked",
       "page": "/pages/routines.html",
       "feature": "checklist",
@@ -410,13 +410,13 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "5b752e938a235672d1bdc5d4354d483e98ac8e44107512606cdbf8f3e3a1ebca",
-      "bytes": 122400
+      "sha256": "bdfac7bb46a6fdc98cbc0a7467a94943b4e580c0f2b1f809c9f091aef2f9c9c4",
+      "bytes": 127758
     },
     {
       "id": "about-desktop",
       "file": "18-about-desktop.jpg",
-      "relativePath": "screenshots/run-001/18-about-desktop.jpg",
+      "relativePath": "screenshots/run-002/18-about-desktop.jpg",
       "state": "desktop",
       "page": "/pages/about.html",
       "feature": "about",
@@ -430,20 +430,20 @@
       "reviewVerdict": "pass",
       "issues": [],
       "recommendations": [],
-      "sha256": "7db2a161f40f5051b08ded934748a632b7daf22053eb7dc5807e9e4bf8199dfa",
-      "bytes": 130827
+      "sha256": "47c411d2d211e8004558c119685cbcb82ac35468643cc24b4e79b7afde84ec50",
+      "bytes": 132370
     }
   ],
   "latest": {
-    "runId": "run-001",
-    "revision": 1,
+    "runId": "run-002",
+    "revision": 2,
     "status": "verified",
     "packageScore": 100,
     "score": 100,
-    "runAt": "2026-12-16T10:12:59.202396Z",
-    "markdownSha256": "8f1ce492b3e959df742eef71a94ac4d56bf21a5f1fd4d1d491ccd21992450688",
-    "pdfSha256": "6bd94c49a420251dc5dd51a780e0cb0f7bcaf1511a782de126d40abdec536109",
-    "seal": "2488984ed123b24c5f627c73f6507c989045d86b1cf003fd0e87308f80bad90b"
+    "runAt": "2026-12-16T11:46:27.350358Z",
+    "markdownSha256": "427dbe162c6f5918cc172177c8893eaab13f980dd0e7a18c78f845d86e7c2a78",
+    "pdfSha256": "ef9b6c096c67b8beeabb2e19571f05f2290be4a6487ad7c6848193e9c643ef2f",
+    "seal": "6987976e4afaeaae33b6fdbdf790f0df9819a9ac41b4227d51b1b0d0c73d93dc"
   },
   "summary": {
     "total": 18,
@@ -462,11 +462,19 @@
       "runId": "run-001",
       "date": "2026-12-16T10:12:59.202396Z",
       "summary": "Initial sealed verification package with 18 reviewed screenshots."
+    },
+    {
+      "revision": 2,
+      "status": "verified",
+      "score": 100,
+      "runId": "run-002",
+      "date": "2026-12-16T11:46:27.350358Z",
+      "summary": "Revision 2 replaces the shared template with a bespoke original design and recaptures 18 reviewed screenshots."
     }
   ],
   "seal": {
     "algorithm": "sha256",
-    "digest": "2488984ed123b24c5f627c73f6507c989045d86b1cf003fd0e87308f80bad90b",
+    "digest": "6987976e4afaeaae33b6fdbdf790f0df9819a9ac41b4227d51b1b0d0c73d93dc",
     "covers": "scope, run, revision, status, package score, screenshot hashes and scores"
   }
 }
